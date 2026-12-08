@@ -1,4 +1,4 @@
-prevalence,best_q0_simulated,min_death_rate_simulated,analytic_q_star,analytic_min_death_rate,mean_final_q
+prevalence of malaria,best_q0_simulated,min_death_rate_simulated,analytic_q_star,analytic_min_death_rate,mean_final_q
 0.0,0.0,0.0,0.0,0.0,0.018268339999999997
 0.2,0.06,0.0376604,0.06521739130434788,0.0376521739130435,0.066307052
 0.4,0.12,0.071472,0.11920529801324511,0.07141721854304642,0.11913705599999998
