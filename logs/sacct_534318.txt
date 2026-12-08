@@ -1,0 +1,5 @@
+JobID           JobName  Partition  AllocCPUS    Elapsed   TotalCPU     MaxRSS      State 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- 
+534318       sickle_sc+   standard          1   00:06:39  06:36.162             COMPLETED 
+534318.batch      batch                     1   00:06:39  06:36.162    121084K  COMPLETED 
+534318.exte+     extern                     1   00:06:39   00:00:00             COMPLETED 

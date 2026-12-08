@@ -1,0 +1,5 @@
+Job 533972 on gl3020.arc-ts.umich.edu with 4 cores
+...........                                                              [100%]
+11 passed in 2.21s
+110 runs, 4 workers, N=10000, G=100
+Done in 1.9 s

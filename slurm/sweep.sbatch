@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=sickle_sweep
-#SBATCH --account=YOUR_ACCOUNT_HERE
+#SBATCH --account=compfor203f26s001_class
 #SBATCH --partition=standard
 #SBATCH --nodes=1
 #SBATCH --ntasks=1

@@ -1,0 +1,11 @@
+Job ID: 533972
+Cluster: greatlakes
+User/Group: anushapx/anushapx
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 4
+CPU Utilized: 00:00:11
+CPU Efficiency: 34.38% of 00:00:32 core-walltime
+Job Wall-clock time: 00:00:08
+Memory Utilized: 82.33 MB
+Memory Efficiency: 4.02% of 2.00 GB (2.00 GB/node)
