@@ -8,8 +8,7 @@ total deaths (malaria + sickle cell disease) in a population, and how does that
 optimum depend on how common deadly malaria is?
 
 ## What the program does
-(TODO - write this in your own words: genotypes AA/AS/SS, one generation =
-malaria + death + random mating, constant population size, what is swept.)
+The program simulates [50,000] people per generation with each person having 0, 1, or 2 sickle alleles. Each generation, each person may get malaria and die, or die of sickle cell disease (SS only). Survivors mate at random to produce the next generation. It sweeps the starting allele frequency (0 to 0.5), malaria prevalence (0 to 0.8), and [100] replicates per setting, for [13,000] runs of [100] generations. It saves genotype counts, malaria cases, deaths by cause, and death rates per generation. Then, itmakes the figures and a table of the allele frequency with the lowest total death rate at each malaria level. That best frequency goes up as malaria gets more common. It also matches the formula for heterozygote advantage, which is what the validation test checks.
 
 ## Model assumptions (all illustrative, NOT measured data)
 | parameter | value | meaning |
@@ -47,6 +46,18 @@ for c in 1 2 4 8 16; do sbatch --cpus-per-task=$c --job-name=sickle_scale_$c slu
 Then `seff <jobid>` and `sacct -j <jobid> --format=JobID,JobName,Partition,AllocCPUS,Elapsed,TotalCPU,MaxRSS,State`
 and save the output in `logs/`.  Job IDs: (TODO)
 
-## Citations
-(TODO: cite any textbook/paper for parameter values, and state how AI
-assistance was used, following Lecture 3 guidelines.)
+## AI Assistance
+
+We used Claude during this project.
+
+**What Claude did:**
+- Wrote the first version of the simulation code (`sicklesim.py`), the parallel sweep script (`run_sweep.py`), the analysis script (`analyze.py`), the pytest tests, `environment.yml`, and the Slurm scripts.
+- Suggested the heterozygote-advantage model and the model parameters. The parameters are illustrative assumptions, not measured data.
+- Helped troubleshoot Great Lakes, git, and GitHub problems (file layout, account name, queue limits, token authentication).
+
+**What we did ourselves:**
+- Anusha: set up the repo, ran all Great Lakes jobs, pushed results and logs
+- Zaina: added .gitignore, ran the pytest log
+- Both of us checked the results against our output
+
+**What we checked:** we ran the tests, compared simulated results to the analytic equilibrium, and confirmed the numbers in the overview against our output files.
