@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/zainahusain/sickle_cell_malaria/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/zainahusain/sickle_cell_malaria
+collecting ... collected 11 items
+
+tests/test_sicklesim.py::test_death_probabilities_by_hand PASSED         [  9%]
+tests/test_sicklesim.py::test_equilibrium_frequency_by_hand PASSED       [ 18%]
+tests/test_sicklesim.py::test_no_malaria_means_no_heterozygote_advantage PASSED [ 27%]
+tests/test_sicklesim.py::test_initial_population_is_hardy_weinberg PASSED [ 36%]
+tests/test_sicklesim.py::test_selection_kills_expected_fraction_of_each_genotype PASSED [ 45%]
+tests/test_sicklesim.py::test_carriers_survive_better_than_both_homozygotes PASSED [ 54%]
+tests/test_sicklesim.py::test_deaths_by_cause_add_up PASSED              [ 63%]
+tests/test_sicklesim.py::test_no_selection_keeps_allele_frequency_roughly_constant PASSED [ 72%]
+tests/test_sicklesim.py::test_sickle_allele_declines_without_malaria PASSED [ 81%]
+tests/test_sicklesim.py::test_death_rate_formula_matches_simulation_generation_zero PASSED [ 90%]
+tests/test_sicklesim.py::test_validation_simulation_converges_to_analytic_equilibrium PASSED [100%]
+
+============================== 11 passed in 4.26s ==============================
